@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "CCC4ugoCwvg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\faust\\Desktop\\PC2\\PC2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\faust\\.nuget\\packages\\microsoft.extensions.caching.stackexchangeredis\\10.0.7\\microsoft.extensions.caching.stackexchangeredis.10.0.7.nupkg.sha512",
+    "C:\\Users\\faust\\.nuget\\packages\\pipelines.sockets.unofficial\\2.2.8\\pipelines.sockets.unofficial.2.2.8.nupkg.sha512",
+    "C:\\Users\\faust\\.nuget\\packages\\stackexchange.redis\\2.7.27\\stackexchange.redis.2.7.27.nupkg.sha512"
+  ],
+  "logs": []
+}
